@@ -34,7 +34,7 @@ sources:
     tier: T1
   - title: "Planting Dates for Vegetable Crops in MD (HG 16)"
     publisher: University of Maryland Extension (copy hosted by the Maryland Department of Agriculture)
-    url: "https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf"
+    url: "https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf"
     tier: T1
   - title: "All About Beans"
     publisher: Iowa State University Extension and Outreach
@@ -143,6 +143,6 @@ Red kidney beans hold the most toxin. The FDA measures raw red kidney beans at 2
 4. USDA FoodData Central, "Beans, pinto, mature seeds, cooked, boiled, without salt" (SR Legacy 175200). https://fdc.nal.usda.gov/food-details/175200/nutrients
 5. University of Maryland Extension, "Growing Beans in a Home Garden." https://extension.umd.edu/resource/growing-beans-home-garden
 6. Virginia Cooperative Extension, "Virginia's Home Garden Vegetable Planting Guide," publication 426-331. https://www.pubs.ext.vt.edu/426/426-331/426-331.html
-7. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001). https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf
+7. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001; archived copy, the live link is gone). https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf
 8. Iowa State University Extension and Outreach, "All About Beans." https://yardandgarden.extension.iastate.edu/how-to/all-about-beans
 9. University of Illinois Extension, "How to Save Seeds." https://extension.illinois.edu/sites/default/files/how_to_save_seeds_062021.pdf

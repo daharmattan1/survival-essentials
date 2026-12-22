@@ -58,7 +58,7 @@ Chlorine bleach and iodine kill bacteria and viruses in clear water. Use chemica
 >   - ***Cryptosporidium*:** bleach, chlorine tablets and iodine do not kill it (CDC). It tolerates chlorine and can live more than 7 days in chlorinated water (CDC). If livestock graze upstream, sewage is possible, or people are camped nearby, boil, or use a filter rated absolute 1 micron or smaller, instead of or before the chemical.
 >   - ***Giardia*:** chemicals can work but need a long wait in cold water (see MANDATORY PREPARATION). If the water is cold and *Giardia* is possible, boil or filter instead.
 >   - Fuel, toxic chemicals, radioactive material, heavy metals, nitrate, algal toxins: not removed. CDC: you "cannot make water containing fuel, toxic chemicals, or radioactive materials" drinkable by disinfecting it.
-> - **Chlorine dioxide tablets** are a different product. Used exactly as directed with a long wait they can act on *Cryptosporidium*, but agencies rate this as "somewhat effective," so boiling or an absolute 1-micron filter remains the dependable choice (CDC).
+> - **Chlorine dioxide tablets** are a different product. Used exactly as directed with a long wait they can act on *Cryptosporidium*, but two CDC pages disagree on how well: the emergency water page says they "will kill" it if you follow the instructions correctly, and the hiking and travel page says "somewhat effective." This entry follows the more cautious page, so boiling or an absolute 1-micron filter remains the dependable choice (CDC).
 > - **Residue:** a faint chlorine smell after the wait is the check that enough chlorine is present (EPA). Taste fixes: see Steps.
 > - **The boundary:** no chemical class and no *Cryptosporidium* coverage. State which threats remain after you use this method.
 
@@ -77,7 +77,7 @@ Chlorine bleach and iodine kill bacteria and viruses in clear water. Use chemica
 |---|---|---|
 | 1 quart or 1 liter | 2 drops | 2 drops |
 | 1 gallon | 8 drops | 6 drops |
-| 2 gallons | 16 drops (about 1/6 tsp) | 12 drops (1/8 tsp) |
+| 2 gallons | 16 drops (count drops: EPA prints 1/4 tsp, this entry's arithmetic gives about 1/6 tsp) | 12 drops (1/8 tsp) |
 | 4 gallons | 1/3 teaspoon | 1/4 teaspoon |
 | 8 gallons | 2/3 teaspoon | 1/2 teaspoon |
 

@@ -1,5 +1,5 @@
 # Food: Plan the Calories, Keep Food Clean, Never Guess on Wild Plants or Mushrooms
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Use this guide when the store is out of reach, the power is off, or you are stuck outdoors and thinking about food. A healthy adult can live several weeks without food [7], so water and shelter come first (see [`02_water.md`](02_water.md) and [`04_shelter.md`](04_shelter.md)).
 
 **This guide never tells you a wild plant, mushroom or animal is edible.** Questions like "can I eat this" or "what can I eat here" go to [`regional/_index.md`](regional/_index.md), then to your region's food hub, for example [`regional/mid-atlantic-appalachian/food_hub.md`](regional/mid-atlantic-appalachian/food_hub.md). Positive ID or do not consume.

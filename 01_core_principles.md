@@ -1,5 +1,5 @@
 # Core Principles: What to Do First, and How to Use This Guide
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Read this guide first. It tells you what to do, in what order, when something has gone wrong: you are lost on a trail, stuck in a car in snow, or sitting at home with the power out. The other ten guides hold the details. This one tells you which to open and when.
 
 First aid in this guide is commonly taught field response for when help is delayed. It is not medical advice. If you can reach 911, get out of immediate danger and call.

@@ -1,5 +1,5 @@
 # Shelter - Getting Through a Night Outside
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Use this guide when you will spend a night away from a heated building: lost on a trail, stuck in a car, caught by weather, or in a house that has lost heat. Cold and wet kill first. Hypothermia (a dangerously low body temperature) can start above 40 F when rain, sweat or cold water has you chilled [2]. Heat comes second [11]. Then the spot you pick can hurt you: dead trees and limbs that fall [15], flash floods [9][10], avalanche slopes [19][20], lightning [7][9]. Last, carbon monoxide (CO, a gas you cannot see or smell, made whenever fuel burns) has killed people asleep in tents [23][24].
 
 First aid here is the commonly taught field response for when help is far away. It is not medical advice. If you can reach 911, call.

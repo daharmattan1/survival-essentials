@@ -26,7 +26,7 @@ sources:
     tier: T1
   - title: "Planting Dates for Vegetable Crops in MD (HG 16)"
     publisher: University of Maryland Extension (copy hosted by the Maryland Department of Agriculture)
-    url: "https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf"
+    url: "https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf"
     tier: T1
   - title: "Virginia's Home Garden Vegetable Planting Guide: Recommended Planting Dates and Amounts to Plant (publication 426-331)"
     publisher: Virginia Cooperative Extension, Virginia Tech
@@ -131,6 +131,6 @@ If you cannot get certified seed, small whole tubers from your own garden crop a
 2. Penn State Extension, "Potatoes in the Garden and the Kitchen." https://extension.psu.edu/potatoes-in-the-garden-and-the-kitchen
 3. Penn State Extension, "Food Safety Questions and Answers" (answer on green potatoes). https://extension.psu.edu/food-safety-questions-and-answers
 4. Oregon State University Extension Service, "Glycoalkaloids in Potato Tubers," EM 9407. https://extension.oregonstate.edu/catalog/pub/em-9407-glycoalkaloids-potato-tubers
-5. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001). https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf
+5. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001; archived copy, the live link is gone). https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf
 6. Virginia Cooperative Extension, "Virginia's Home Garden Vegetable Planting Guide," publication 426-331. https://www.pubs.ext.vt.edu/426/426-331/426-331.html
 7. Massey University, "Potato (Solanum tuberosum)," Poisonous Plants Database (page dated 2007). https://poisonousplants.massey.ac.nz/data/potato/potato.html

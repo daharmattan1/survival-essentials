@@ -10,7 +10,7 @@ source_tier: T1
 sources:
   - title: "Wireless Emergency Alerts (IPAWS)"
     publisher: "FEMA"
-    url: "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public/wireless-emergency-alerts"
+    url: "https://web.archive.org/web/20250529065352/https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public/wireless-emergency-alerts"
     tier: T1
   - title: "Wireless Emergency Alerts (WEA)"
     publisher: "National Weather Service"
@@ -22,7 +22,7 @@ sources:
     tier: T1
   - title: "Emergency Alert System"
     publisher: "FEMA"
-    url: "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public/emergency-alert-system"
+    url: "https://webarchive.library.unt.edu/web/20201218113631id_/https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public/emergency-alert-system"
     tier: T1
   - title: "Emergency Alert System (EAS) description"
     publisher: "National Weather Service"
@@ -210,10 +210,10 @@ A weather radio only listens. Transmitting rules differ by service. Under 47 CFR
 
 All pages opened 2026-10-21. Where a site blocked automated fetches, the note below says how it was read.
 
-1. Wireless Emergency Alerts (IPAWS). FEMA. https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public/wireless-emergency-alerts
+1. Wireless Emergency Alerts (IPAWS). FEMA (archived copy, May 2025; the live page is gone). https://web.archive.org/web/20250529065352/https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public/wireless-emergency-alerts
 2. Wireless Emergency Alerts (WEA). National Weather Service. https://www.weather.gov/wrn/wea
 3. Emergency Alerts. Ready.gov / FEMA. https://www.ready.gov/alerts
-4. Emergency Alert System. FEMA. https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public/emergency-alert-system
+4. Emergency Alert System. FEMA (archived copy, December 2020; the live page is gone). https://webarchive.library.unt.edu/web/20201218113631id_/https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public/emergency-alert-system
 5. Emergency Alert System (EAS) description. National Weather Service. https://www.weather.gov/nwr/eas_description
 6. NOAA Weather Radio All Hazards. National Weather Service. https://www.weather.gov/nwr/
 7. NWR Receivers. National Weather Service. https://www.weather.gov/nwr/nwr_receivers

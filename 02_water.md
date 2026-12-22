@@ -1,5 +1,5 @@
 # Water: Find It, Treat It, Store It
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Use this guide if your tap water is off, you are under a boil-water notice, you are outdoors with a questionable source, or you are planning ahead. If local officials give different advice, follow theirs.
 
 ## Start here
@@ -292,7 +292,7 @@ You have no stove, no filter, and no fuel. You have 2 gallons of brown creek wat
 4. Stir. Wait 30 minutes [2]. Giardia needs longer, and cold water needs boiling or filtering instead (see [Bleach](#bleach)). If you cannot boil or filter, wait the long Giardia time [18].
 5. Smell it. A faint chlorine smell is the check. No smell: add the same dose again and wait 15 more minutes [2].
 6. Bleach will not reliably stop Crypto. If livestock graze upstream or people are camped nearby, boil if you can find fuel, or use a filter rated absolute 1 micron or smaller [1][18][21][22].
-7. Keep it in a clean, covered container [16].
+7. Keep it in a clean, covered container [2].
 
 ---
 
@@ -401,7 +401,7 @@ Agency numbers differ slightly (elevation threshold, bleach drops). Local public
 13. Disaster Relief: Drinking Water in an Emergency (P2243). Mississippi State University Extension. https://extension.msstate.edu/publications/disaster-relief-drinking-water-emergency
 14. Emergency Water Supplies (BAE-1519, about 2004). Oklahoma State University Extension. https://pods.okstate.edu/fact-sheets/BAE-1519pod.pdf
 15. Emergency Water Sources. Regional Water Providers Consortium (Portland, OR). https://www.regionalh2o.org/node/39
-16. Heat Stress: Hydration (NIOSH 2017-126). CDC/NIOSH. https://www.cdc.gov/niosh/mining/UserFiles/works/products/training/keepingcool/2017-126_hydration.pdf
+16. Heat Stress: Hydration (NIOSH 2017-126). CDC/NIOSH. https://stacks.cdc.gov/view/cdc/45851/cdc_45851_DS1.pdf
 17. Dehydration. NIH MedlinePlus. https://medlineplus.gov/dehydration.html
 18. Wilderness Medical Society Clinical Practice Guidelines on Water Treatment (2024). Wilderness Environ Med. https://stacks.cdc.gov/view/cdc/153527/cdc_153527_DS1.pdf
 19. Household Water Treatment and Safe Storage Following Emergencies and Disasters (about 2005). World Health Organization. https://www.who.int/docs/default-source/wash-documents/wash-in-emergencies/household-water-treatment-and-safe-storage-after-emergencies.pdf

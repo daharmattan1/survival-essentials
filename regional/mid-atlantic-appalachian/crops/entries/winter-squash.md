@@ -22,7 +22,7 @@ sources:
     tier: T2
   - title: "Planting Dates for Vegetable Crops in MD (HG 16)"
     publisher: University of Maryland Extension (copy hosted by the Maryland Department of Agriculture)
-    url: "https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf"
+    url: "https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf"
     tier: T1
   - title: "Virginia's Home Garden Vegetable Planting Guide: Recommended Planting Dates and Amounts to Plant (publication 426-331)"
     publisher: Virginia Cooperative Extension, Virginia Tech
@@ -129,6 +129,6 @@ How crossing works, from Illinois Extension [6]:
 1. University of Maryland Extension, "Growing Winter Squash in a Home Garden" (updated April 5, 2023). https://extension.umd.edu/resource/winter-squash
 2. University of Illinois Extension, "Winter Squash," Home Vegetable Gardening. https://extension.illinois.edu/gardening/winter-squash
 3. America's Poison Centers (Poison Control), "Toxic squash syndrome: If it's bitter, it's not dinner." https://www.poison.org/articles/toxic-squash-syndrome-if-it-s-bitter-it-s-not-dinner
-4. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001). https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf
+4. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001; archived copy, the live link is gone). https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf
 5. Virginia Cooperative Extension, "Virginia's Home Garden Vegetable Planting Guide," publication 426-331. https://www.pubs.ext.vt.edu/426/426-331/426-331.html
 6. University of Illinois Extension, "How to Save Seeds." https://extension.illinois.edu/sites/default/files/how_to_save_seeds_062021.pdf

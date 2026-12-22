@@ -1,5 +1,5 @@
 # First Aid: What to Do Until Help Arrives, or When It Cannot
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 This is not medical advice. It is commonly taught field response, for the hours when professional care is late or out of reach. If you can call 911, call first, then use this page while you wait. Reading is not training; take a hands-on course (Red Cross, American Heart Association, Stop the Bleed) [34][33].
 
 The fastest dangers are heavy bleeding, no breathing, and a severe allergic reaction (this guide's judgment, following the Army's massive-bleeding-first order [41]), then shock. The slower ones are cold, heat, lost fluid, and infection. This guide takes them in that order.

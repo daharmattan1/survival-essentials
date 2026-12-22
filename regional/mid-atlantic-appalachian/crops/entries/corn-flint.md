@@ -30,7 +30,7 @@ sources:
     tier: T1
   - title: "Planting Dates for Vegetable Crops in MD (HG 16)"
     publisher: University of Maryland Extension (copy hosted by the Maryland Department of Agriculture)
-    url: "https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf"
+    url: "https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf"
     tier: T1
   - title: "How to Save Seeds"
     publisher: University of Illinois Extension
@@ -127,5 +127,5 @@ Choose open-pollinated varieties; hybrids do not give seed like the parent [7]. 
 3. Purdue University Cooperative Extension Service, Grain Quality Fact Sheet #10, "The 1992 Indiana Stored-Corn Quality Survey Preliminary Conclusions" (1993). https://www.extension.purdue.edu/extmedia/GQ/GQ-10.html
 4. University of Maryland Extension, "Growing Sweet Corn in a Home Garden." https://extension.umd.edu/resource/growing-sweet-corn-home-garden
 5. Virginia Cooperative Extension, "Virginia's Home Garden Vegetable Planting Guide," publication 426-331. https://www.pubs.ext.vt.edu/426/426-331/426-331.html
-6. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001). https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf
+6. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001; archived copy, the live link is gone). https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf
 7. University of Illinois Extension, "How to Save Seeds." https://extension.illinois.edu/sites/default/files/how_to_save_seeds_062021.pdf

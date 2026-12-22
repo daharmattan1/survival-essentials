@@ -77,6 +77,13 @@ serious errors in entries it had passed. It was never a human sign-off._
 
 ## Change log
 
+### 2026-12-22: corrections
+
+- Water hemlock: the warning gate and the emergency line now act on any one sign, not all of them together.
+- Purple center flower no longer reads as a wild carrot test; EPA's printed teaspoon figure and the two differing CDC chlorine dioxide statements are now disclosed.
+- Each survey guide says it was checked by AI only. No human safety read has been done.
+- Corrected the stated download size, stale review-packet notes, the missing Northeast pack in `AGENTS.md` and the review form, and four dead source links.
+
 ### Pass 2 (2026-10)
 
 A rewrite and expansion, with every claim re-checked by AI agents that opened the sources. **No human
