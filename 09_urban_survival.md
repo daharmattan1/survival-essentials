@@ -1,5 +1,5 @@
 # Urban Survival: Riding Out a Power, Water, Heat or Cold Failure at Home
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Use this guide when the power is out, the water is off or under a notice, or the weather is dangerous and you are staying put. It is written for households that may include kids, older relatives, or someone who depends on medicine or a machine. Nothing here needs the internet.
 
 > **Act now**

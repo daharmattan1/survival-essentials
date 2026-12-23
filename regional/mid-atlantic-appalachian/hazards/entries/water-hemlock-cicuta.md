@@ -67,10 +67,10 @@ hazard_type: plant
 >
 > **This list can help you recognize a suspect. It can never clear a plant.**
 >
-> **Treat a plant as water hemlock if ALL of these hold:**
-> - A white umbrella-shaped flower cluster (umbel) on a tall, hairless, hollow stem, often purple-streaked or spotted [5][6][8]
-> - Leaves divided two or three times into toothed leaflets [5], with the side veins running to the notches between the teeth [1][4]. The Forest Service describes veins that fork, one branch to the leaflet tip and one to the notch [3]. Sources word this differently, so do not use it to clear a plant
-> - Growing in wet ground: ditches, stream banks, pond edges, marshes [3][4]
+> **Leave the plant alone and treat it as water hemlock if ANY ONE of these is true. One sign is enough. A missing sign, such as no flowers yet, never clears a plant:**
+> - A white umbrella-shaped flower cluster (umbel), or a hairless, hollow stem. The stem is often purple-streaked or spotted, but it can be solid green [5][6][8]
+> - Leaves divided two or three times into toothed leaflets [5], whatever the veins look like. Side veins running to the notches between the teeth are a further warning [1][4]. The Forest Service describes veins that fork, one branch to the leaflet tip and one to the notch [3]. Sources word this differently, so do not use it to clear a plant
+> - Growing in or beside wet ground (ditches, stream banks, pond edges, marshes [3][4]) with any resemblance to a parsnip, wild carrot or other carrot-family plant [2]
 >
 > **Do NOT dig, taste or eat any wild member of the carrot family if ANY of these are present:**
 > - It has an umbrella-shaped white flower cluster and you are not certain which plant it is
@@ -104,7 +104,7 @@ The USDA's Agricultural Research Service calls water hemlock the most violently 
 - **Parsnips.** CDC says it is similar in appearance to parsnips [2]. USDA ARS says it has been mistaken for wild parsnips, other herbs and medicinal plants [1]. A boy in Cabell County, West Virginia, died after eating a root, presumably mistaken for a parsnip, in a case reported in 1934 [7].
 - **Wild ginseng.** Two brothers digging for wild ginseng in a Maine swamp ate a water hemlock root. One died about 3 hours after eating it [2].
 - **Water parsnip.** Water parsnip has green, often finely hairy stems. Its leaves are slightly serrated and usually not subdivided. Its flower heads are flatter and smaller, 2 to 5 inches, against about 6 inches and more dome-shaped for water hemlock [6].
-- **Wild carrot (Queen Anne's lace).** NC State lists wild carrot as often confused with water hemlock [4]. Wild carrot is about 1 to 4 feet tall [9]. The Fish and Wildlife Service describes a small reddish floret sometimes in the middle and fuzzy stems [8]. Its stems are covered with coarse hairs, and it often has one dark purple floret in the center of the umbel [9]. Water hemlock stems are hairless [5].
+- **Wild carrot (Queen Anne's lace).** NC State lists wild carrot as often confused with water hemlock [4]. Wild carrot is about 1 to 4 feet tall [9]. The Fish and Wildlife Service describes a small reddish floret sometimes in the middle and fuzzy stems [8]. Its stems are covered with coarse hairs, and it often has one dark purple floret in the center of the umbel [9]. A purple center flower does not clear a plant: NC State's [poison hemlock page](https://plants.ces.ncsu.edu/plants/conium-maculatum/) also describes one purple flower in the center of the cluster. Water hemlock stems are hairless [5].
 - **Cow parsnip and wild parsnip.** The U.S. Fish and Wildlife Service groups them with water hemlock and Queen Anne's lace as six look-alikes to avoid, and says they can be hard to tell apart. It does not say which is mistaken for which [8]. Cow parsnip is taller, 4 to 10 feet, with fuzzy, grooved stems. Yellow flowers help tell wild parsnip apart [8].
 - **Poison hemlock.** USDA ARS says water hemlock may be confused with poison hemlock because of the similar names [1]. They are different plants with different toxins.
 - **Angelica.** No source opened for this entry names angelica as a look-alike of water hemlock, so it is not listed. Treat any unidentified wetland umbel as water hemlock.
@@ -138,7 +138,7 @@ The USDA's Agricultural Research Service calls water hemlock the most violently 
 - **Any suspected eating of water hemlock, even a bite or a taste, is an emergency now.** Call Poison Help, 1-800-222-1222, and get to an emergency room. Mild symptoms can begin within 15 to 90 minutes, and a death has been reported about 3 hours after a few bites [2].
 - **Call 911** for seizures, unresponsiveness, trouble breathing or collapse [10].
 - **Do not wait for symptoms to settle.** Severe poisoning can move from first symptoms to seizures quickly [2].
-- **Hairless, hollow, purple-streaked stem plus wet ground plus a root that was eaten:** treat it as water hemlock until an expert says otherwise.
+- **Any part was eaten from a plant with ANY ONE of the warning signs at the top of this entry:** treat it as water hemlock until an expert says otherwise. Do not wait to check for the other signs.
 
 ## Sources
 

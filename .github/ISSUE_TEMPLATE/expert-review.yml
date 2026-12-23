@@ -18,6 +18,11 @@ body:
         - regional/mid-atlantic-appalachian/game-animals
         - regional/mid-atlantic-appalachian/crops
         - regional/mid-atlantic-appalachian/hazards
+        - regional/northeast-new-england/mushrooms
+        - regional/northeast-new-england/edible-plants
+        - regional/northeast-new-england/game-animals
+        - regional/northeast-new-england/crops
+        - regional/northeast-new-england/hazards
         - substrate/01_core_principles
         - substrate/02_water
         - substrate/03_fire

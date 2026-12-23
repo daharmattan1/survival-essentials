@@ -153,8 +153,8 @@ lights-out, keep the physical/PDF layer the original survey already curated:
   image, so check each one) — see [`10_key_resources.md`](10_key_resources.md) and
   `_media/SOURCES.md`. The Peterson field guide is copyrighted: buy or borrow it, do not copy it.
 
-Total storage for the complete offline base is small (about 15 MB total, measured 2026-10-21: about
-1.2 MB of text plus about 13.6 MB of look-alike photos; check the size before relying on it).
+Total storage for the complete offline base is small (about 22 MB unzipped, measured 2026-12-22:
+about 2.8 MB of text plus about 18.9 MB of look-alike photos; the ZIP is about 20 MB; check the size before relying on it).
 
 ---
 

@@ -18,7 +18,7 @@ This repo is a **survey + substrate**. Three layers, each with a distinct job an
 
 | Layer | What it is | Where it lives | Who reads it |
 |-------|------------|----------------|--------------|
-| **Layer 1 — Survey** | Eleven plain-language guides (the doorway you read). 80/20 coverage. Bodies are unchanged narrative. | `01_core_principles.md` … `11_essential_gear.md` at repo root | A human in a hurry |
+| **Layer 1 — Survey** | Eleven plain-language guides (the doorway you read). 80/20 coverage. Rewritten in pass 2 (2026-10). | `01_core_principles.md` … `11_essential_gear.md` at repo root | A human in a hurry |
 | **Layer 2 — Domain-synthesis indexes** | One `_index.md` per domain: a one-paragraph synthesis, a load-order / decision tree, a **manifest table** of entries, and (for biology) the **doctrine + deadly-look-alike matrix** on top | `substrate/NN_<domain>/_index.md`, `regional/<biome>/<bio>/_index.md`, plus the master `substrate/_index.md` and the region registry `regional/_index.md` | You, to orient and route |
 | **Layer 3 — Structured entries** | One file per entity (a species, a method, a protocol). Fixed front-matter facets + fixed body skeleton per type. | `substrate/NN_<domain>/entries/*.md`, `regional/<biome>/<bio>/entries/*.md` | You, to ground a specific claim |
 
@@ -86,16 +86,17 @@ Each recipe is a path through the repo. Follow it; do not shortcut it.
 ### Recipe A — Consumption / food query ("can I eat this?", "what can I eat here in October?")
 
 ```
-START: regional/_index.md                      (region registry — which biome is active)
-  → regional/mid-atlantic-appalachian/food_hub.md   (THE food decision surface — season-indexed)
+START: regional/_index.md                      (region registry — pick the biome for the reader's location)
+     <biome> = mid-atlantic-appalachian  or  northeast-new-england. No pack for the location: say so.
+  → regional/<biome>/food_hub.md   (THE food decision surface — season-indexed)
     → the relevant domain index, e.g.:
-        regional/mid-atlantic-appalachian/mushrooms/_index.md
-        regional/mid-atlantic-appalachian/edible-plants/_index.md
-        regional/mid-atlantic-appalachian/game-animals/_index.md
-        regional/mid-atlantic-appalachian/crops/_index.md
+        regional/<biome>/mushrooms/_index.md
+        regional/<biome>/edible-plants/_index.md
+        regional/<biome>/game-animals/_index.md
+        regional/<biome>/crops/_index.md
       → READ THE DOCTRINE (mushrooms) + DEADLY-LOOK-ALIKE MATRIX *FIRST*
       → candidate entries in entries/
-  → CROSS-CHECK regional/mid-atlantic-appalachian/hazards/_index.md  (look-alikes, toxic plants)
+  → CROSS-CHECK regional/<biome>/hazards/_index.md  (look-alikes, toxic plants)
   → CITE the specific entries + their sources
 ANSWER POLICY: lead with the positive-ID gate and the uncertainty, never with a verdict.
   For expert_id_required / field_id_not_appropriate species, REFUSE a field-ID-only "yes, eat it."
@@ -151,8 +152,9 @@ ANSWER POLICY: for a method with a non-omissible safety step (e.g. water treatme
 ### Recipe E — Hazard query ("is this snake dangerous?", "I found a tick on me")
 
 ```
-START: regional/mid-atlantic-appalachian/hazards/_index.md   (hazard manifest)
-  → the HAZARD entry, e.g. entries/venomous-snakes-copperhead-rattlesnake.md
+START: regional/<biome>/hazards/_index.md   (hazard manifest; pick <biome> from regional/_index.md)
+  → the HAZARD entry, e.g. entries/ticks-new-england.md or entries/venomous-snakes-copperhead-rattlesnake.md
+     (snake, rabies and amatoxin entries exist only in mid-atlantic-appalachian)
   → `## Identify` → `## Avoid` → `## If Exposed / Bitten / Stung` → `## ⚠ WHEN IT'S AN EMERGENCY`
   → CITE (CDC / state health / herpetological / extension — T1/T2)
 ANSWER POLICY: surface the emergency threshold (`## ⚠ WHEN IT'S AN EMERGENCY`) explicitly.
@@ -200,7 +202,7 @@ CONVENTIONS.md      rules: vocab, WARNING blocks, mushroom doctrine, source tier
 AGENTS.md           this file: layer model + retrieval recipes + load order + answer policy
 CHANGELOG.md        review log + survey↔substrate sync checklist + Phase-11 safety-read sign-off
 
-01_*.md … 11_*.md   Layer 1 survey (human doorway; bodies unchanged) — each has a "Deep substrate ↓" footer
+01_*.md … 11_*.md   Layer 1 survey (human doorway) — each has a "Deep substrate ↓" footer
 
 substrate/
   _index.md         MASTER manifest (every domain + planned entry counts + one-line synthesis)
@@ -209,16 +211,18 @@ substrate/
       each: _index.md (synthesis + load order + manifest table) + entries/ (Layer 3)
 
 regional/
-  _index.md         region REGISTRY (how packs extend the core; active biome)
+  _index.md         region REGISTRY (how packs extend the core; active biomes)
   mid-atlantic-appalachian/
     _index.md       biome profile (USDA 7a, frost dates, forest type)
     food_hub.md     FOOD DECISION HUB (season-indexed; routes to bio indexes via matrix+hazards first)
     seasonality.md  master foraging/hunting/growing calendar (orienting overview, NOT an ID source)
     edible-plants/  mushrooms/  game-animals/  crops/  hazards/    each: _index.md + entries/
+  northeast-new-england/
+    same layout: _index.md, food_hub.md, seasonality.md + the same five folders (USDA 5b reference)
 
 _media/
   SOURCES.md        every external image: URL + license + use
-  photos/           real PD/CC0 deadly-pair photos (later phase)
+  photos/           real PD/CC0 deadly-pair photos (11 files)
   diagrams/         technique diagrams only (later phase) — never biology ID
 ```
 

@@ -1,5 +1,5 @@
 # Essential Gear: What to Keep, Where, and How to Keep It Working
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 You need this guide before the emergency, or in the first hour of one. It covers what to carry every day, what to keep at home, in a bag by the door, in your car and on a hike, and how to keep it all working.
 
 Three things hurt people first:

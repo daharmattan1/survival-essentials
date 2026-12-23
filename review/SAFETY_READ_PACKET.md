@@ -70,8 +70,8 @@ Why this order:
 
 Found while building this packet. None of these changes a safety claim.
 
-- **Old `reviewed` stamps are still on 52 entries.** They are pass-1 labels from an AI-only check. The audits say they are void and that a later pass-2 phase relabels them. They show in the Status column of each domain file. By folder: crops 5, edible-plants 5, game-animals 5, hazards 3, mushrooms 5, 01_core_principles 3, 03_fire 3, 04_shelter 3, 05_food 3, 06_first_aid 5, 07_navigation 3, 09_urban_survival 3, 10_key_resources 3, 11_gear 3.
-- **Four entries have front matter that is not valid YAML**, so a strict parser fails on them. The cause is an unquoted colon in a value. The packet builder read them with a fallback parser. They are `substrate/04_shelter/entries/cold-weather-sleep-system.md`, `substrate/04_shelter/entries/tarp-configurations.md`, `substrate/10_key_resources/entries/physical-book-backup-layer.md` and `regional/mid-atlantic-appalachian/mushrooms/entries/morel-morchella.md`.
+- **No entry carries a `reviewed` stamp.** The pass-1 stamps were an AI-only check and have been removed. All 116 entries say `agent-verified` (checked 2026-12-22).
+- **All 116 entries have front matter that parses as valid YAML** (checked 2026-12-22). The four that failed when this packet was built are fixed.
 - **Line numbers in the tables will drift.** They match the files as of the day this packet was built. If an entry is edited, rebuild or re-check the line numbers before the read.
 - **The survey guides cannot be marked by the script.** They have no `review_status`, and the script needs a folder with an `_index.md` and an `entries/` folder. Their sign-off goes in [CHANGELOG.md](../CHANGELOG.md) by hand.
 - **Domain 12 spans five folders,** so it needs five script runs. Run one only for a folder whose entries were read.

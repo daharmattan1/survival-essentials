@@ -1,5 +1,5 @@
 # Fire - Staying Warm, Staying Alive, Not Starting a Second Emergency
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Fire keeps you warm, dries your clothes, and gets you found. It can also kill you. This guide gets you a working fire fast, and tells you when not to light one.
 
 **The one rule that matters most: fire goes OUTSIDE.** Never burn anything in a tent, car, garage, or house. The only exception is a stove or fireplace built to vent and kept in working order. Opening a flap or a window does not fix this [1][18].

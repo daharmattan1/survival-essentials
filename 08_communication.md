@@ -1,5 +1,5 @@
 # Communication - Call for Help, Get Warnings, Be Found
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Use this guide when you need to reach 911, tell your family you are alive, hear a warning before it arrives, or be found by rescuers. Three things hurt first: you cannot call for help or be found, you miss the warning, or you act on a rumor. In a disaster, phone networks jam, so calls fail and texts are delayed [3]. In remote country there may be no coverage at all.
 
 Radio rules are federal law. Rules and fees change; check the Federal Communications Commission (FCC) at fcc.gov before you buy or transmit.

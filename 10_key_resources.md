@@ -1,5 +1,5 @@
 # Key Resources: What to Have on Hand and Where to Learn More
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Use this chapter before an emergency, to decide what to keep on paper, what to download, which classes to take and which sources to trust. It does not replace training.
 
 First aid information in this repository is general information, not medical advice. In an emergency, call 911.
@@ -171,7 +171,7 @@ Ask these five questions. Two "no" answers mean do not act on it for a life-safe
 
 ## Use this repository offline
 
-1. **Get the whole thing.** On Wi-Fi, download the repository as a ZIP from its GitHub page (github.com/daharmattan1/survival-essentials) or clone it on a computer. About 15 MB on 2026-10-21: about 1.2 MB of text and about 13.6 MB of photos in `_media` (this guide's measurement).
+1. **Get the whole thing.** On Wi-Fi, download the repository as a ZIP from its GitHub page (github.com/daharmattan1/survival-essentials) or clone it on a computer. About 22 MB unzipped on 2026-12-22: about 2.8 MB of text and about 18.9 MB of photos in `_media`; the ZIP is about 20 MB (this guide's measurement).
 2. **Keep the folder structure.** Links between files are relative, so a file moved alone loses its links.
 3. **Open it with any text or markdown viewer.** Start with [`README.md`](README.md).
 4. **Print the cards.** Each guide ends with a quick-reference card: [`01_core_principles.md`](01_core_principles.md), [`02_water.md`](02_water.md), [`03_fire.md`](03_fire.md), [`04_shelter.md`](04_shelter.md), [`05_food.md`](05_food.md), [`06_first_aid.md`](06_first_aid.md), [`07_navigation.md`](07_navigation.md), [`08_communication.md`](08_communication.md), [`09_urban_survival.md`](09_urban_survival.md) and [`11_essential_gear.md`](11_essential_gear.md), plus this chapter's card below. Print the ones for your likeliest emergencies and keep them with your kit.

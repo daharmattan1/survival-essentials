@@ -1,5 +1,5 @@
 # Navigation - Staying Found and Finding Your Way
-
+**Checked by AI only. No qualified person has reviewed this guide.**\
 Use this guide before a trip, to avoid getting lost, and when you think you already are. Most navigation trouble is walking farther after you stopped knowing where you were. What hurts you first, in this order:
 
 1. **Moving while lost.** Searchers look along the route you told someone about. "Changing location will make it difficult for authorities to find you" [2].

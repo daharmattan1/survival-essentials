@@ -14,7 +14,7 @@ sources:
     tier: T1
   - title: "Planting Dates for Vegetable Crops in MD (HG 16)"
     publisher: University of Maryland Extension (copy hosted by the Maryland Department of Agriculture)
-    url: "https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf"
+    url: "https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf"
     tier: T1
   - title: "Virginia's Home Garden Vegetable Planting Guide: Recommended Planting Dates and Amounts to Plant (publication 426-331)"
     publisher: Virginia Cooperative Extension, Virginia Tech
@@ -99,7 +99,7 @@ To keep a line going: let a few plants live through the winter (Maryland says ka
 ## Sources
 
 1. University of Maryland Extension, "Growing Leafy Greens in a Home Garden." https://extension.umd.edu/resource/leafy-greens
-2. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001). https://mda.maryland.gov/farm_to_school/School%20Gardens/UME-HG16%202001%20Planting%20Dates%20for%20Vegetable%20Crops%20in%20MD.pdf
+2. University of Maryland Extension, "Planting Dates for Vegetable Crops in MD," HG 16 (2001; archived copy, the live link is gone). https://webarchive.library.unt.edu/web/20090116201411id_/http://www.hgic.umd.edu/_media/documents/hg16_000.pdf
 3. Virginia Cooperative Extension, "Virginia's Home Garden Vegetable Planting Guide," publication 426-331. https://www.pubs.ext.vt.edu/426/426-331/426-331.html
 4. National Center for Home Food Preservation, "Got the Wintertime 'Greens'?" (2014). https://nchfp.uga.edu/blog/got-the-wintertime-greens
 5. University of Illinois Extension, "How to Save Seeds." https://extension.illinois.edu/sites/default/files/how_to_save_seeds_062021.pdf

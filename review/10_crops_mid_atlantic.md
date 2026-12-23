@@ -6,7 +6,7 @@
 
 - **Estimated time: 40 minutes at most** for the targeted check below (14 claims at about 2 minutes each; 8 minutes for the checklist and the sign-off).
 - **The full read is extra.** The entries in this domain run about 13,850 words, roughly 55 minutes at 250 words per minute. The sign-off at the bottom asks which entries you read. [CONTRIBUTING.md](../CONTRIBUTING.md) says to tick the sign-off box only if you read them all. A partial read is still useful. Say so.
-- **Where it stands:** the Status column shows what each file says today. `draft` and `agent-verified` mean an AI wrote or checked it. A `reviewed` there is a pass-1 stamp from an AI-only check, and pass 2 found serious errors in entries carrying it, so treat it as void. Only your sign-off, followed by `scripts/mark_reviewed.py`, makes an entry `reviewed`.
+- **Where it stands:** the Status column shows what each file says today. Every entry says `agent-verified`, which means AI agents wrote and checked it. The old pass-1 `reviewed` stamps are gone. Only your sign-off, followed by `scripts/mark_reviewed.py`, makes an entry `reviewed`.
 - **How the tables were made:** every claim, line number and source link was copied from the current files. Bold and italic markers are dropped from the quoted text. The wording is unchanged. Line numbers are for the file as it stands today and will drift if the file is edited. A source label starting T1, T2 or T3 is the tier the entry gives it.
 - **After sign-off, you run this yourself:**
 
